@@ -1,0 +1,9 @@
+{
+  "name": "meses-a-pagar-servidor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Base de dados partilhada para EDUARDO MANUEL_CPG/INSS",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
